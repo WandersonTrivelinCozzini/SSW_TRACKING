@@ -1,0 +1,31 @@
+SSWTracking/
+│
+├── Source/
+│   ├── Forms/
+│   ├── Controller/
+│   ├── Core/
+│   ├── Model/
+│   ├── Services/
+│   ├── Providers/
+│   ├── Utils/
+│   └── Resources/
+│
+├── Config/
+│   └── config.ini
+│
+├── Images/
+│
+├── Logs/
+│
+├── Samples/
+│   └── tracking_mock.json
+│
+├── SQL/
+│
+├── Docs/
+│
+├── README.md
+│
+├── .gitignore
+│
+└── SSWTracking.dproj
